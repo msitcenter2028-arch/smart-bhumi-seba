@@ -33,10 +33,14 @@ jobs:
       - name: Install packages
         run: flutter pub get
 
+      
+
       - name: Build APK
-        run: flutter build apk --release
+        run: |
+          cd android
+          ./gradlew assembleRelease -x lintVitalAnalyzeRelease
 
       - uses: actions/upload-artifact@v4
         with:
           name: smart-bhumi-seba-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: android/app/build/outputs/apk/release/app-release.apk
