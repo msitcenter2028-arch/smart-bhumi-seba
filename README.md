@@ -1,2 +1,2 @@
 # smart-bhumi-seba
-Land 
+Smart Bhumi Seba Android App
