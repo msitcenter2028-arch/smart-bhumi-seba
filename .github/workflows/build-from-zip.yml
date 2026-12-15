@@ -41,6 +41,6 @@ jobs:
           ./gradlew assembleRelease -x lintVitalAnalyzeRelease
 
       - uses: actions/upload-artifact@v4
-        with:
+        run:
           name: smart-bhumi-seba-apk
           path: android/app/build/outputs/apk/release/app-release.apk
